@@ -1,1 +1,1 @@
-# zad3b
+# zad3bLinia od E
